@@ -1,0 +1,12 @@
+[
+    {"id": 1, "nom":"Hp", "prix": 200000, "disque": 256 },
+    {"id": 2, "nom":"Dell", "prix": 250000, "disque":256 },
+    {"id": 3, "nom":"Lenovo", "prix": 300000, "disque":512 },
+    {"id": 4, "nom":"Asus", "prix": 350000, "disque":256 },
+    {"id": 5, "nom":"Hp", "prix": 350000, "disque":512 },
+    {"id": 6, "nom":"Asus", "prix": 400000, "disque":256 },
+    {"id": 7, "nom":"Lenovo", "prix": 450000, "disque":512 },
+    {"id": 8, "nom":"Mac book", "prix": 500000, "disque":512 },
+    {"id": 9, "nom":"Acer", "prix": 500000, "disque":512 },
+    {"id": 10, "nom":"Dell", "prix": 350000, "disque":512 }
+]
